@@ -18,21 +18,21 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [ehsanhafij-hub/core-ai-07-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-07-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [ehsanhafij-hub/core-ai-11-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-11-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [ehsanhafij-hub/core-ai-15-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-15-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
+| [jankenshow/onnxruntime-coreai-ep](https://github.com/jankenshow/onnxruntime-coreai-ep) | 1 | 2026-11-22 | strong | Conversion | (no description) |
 | [2330172-arch/coreai](https://github.com/2330172-arch/coreai) | 0 | 2026-06-03 | weak | Running models in your app | coreai |
 | [SoreGus/AppleCoreAI](https://github.com/SoreGus/AppleCoreAI) | 0 | 2026-09-29 | strong | Learning | (no description) |
 | [ben0112/coreai-runner](https://github.com/ben0112/coreai-runner) | 0 | 2026-11-22 | strong | Benchmarks & engineering notes | SwiftUI + Core AI NPU model runner for Apple Silicon (M5 Max first) |
 | [bubstackdev/corsairs](https://github.com/bubstackdev/corsairs) | 0 | 2026-10-15 | strong | Running models in your app | Safe Rust inference using Apple Core AI on Apple Silicon |
 | [caguilar-dev/moss-soundeffect-coreai](https://github.com/caguilar-dev/moss-soundeffect-coreai) | 0 | 2026-09-05 | strong | Models | Experimental Core AI port and native Swift runtime for MOSS SoundEffect v2 |
+| [elnaggaralex/OnDeviceAI](https://github.com/elnaggaralex/OnDeviceAI) | 0 | 2026-10-10 | strong | Running models in your app | iOS App to test iOS Apple Intelligence models and custom Core AI Models |
 | [hbmartin/Foundation-Models-and-Core-AI-and-MLX-skills](https://github.com/hbmartin/Foundation-Models-and-Core-AI-and-MLX-skills) | 0 | 2026-07-27 | strong | Learning | An independent, evidence-backed guide and research corpus for Apple's 2026 on-device AI stack: Foundation Models, Core AI, MLX, Evaluations, Speech, and Metal. |
 | [laclouis5/rfdetr-coreai](https://github.com/laclouis5/rfdetr-coreai) | 0 | 2026-06-17 | strong | Conversion | Convert RF-DETR (Roboflow) object detectors to Core AI .aimodel assets for macOS/iOS. |
 | [prayush21/apple-ai-inference](https://github.com/prayush21/apple-ai-inference) | 0 | 2026-09-21 | strong | Models | Ports of the WWDC26 Core AI toolchain: snakeAI, SmolLM2, and a zero-shot System One decision model benchmarked against Jev and Laya |
+| [rock74710/TypelessCoreAI](https://github.com/rock74710/TypelessCoreAI) | 0 | 2026-11-30 | strong | Models | macOS dictation with Apple Speech and Breeze Core AI |
 
 ## Hugging Face
 
 | Model | Downloads | Likes |
 |---|---|---|
-| [silv4souz4/embeddinggemma-2-coreai-w8a16](https://huggingface.co/silv4souz4/embeddinggemma-2-coreai-w8a16) | 12 | 1 |
-| [ivanfioravanti/d1-2B-gestures-CoreAI](https://huggingface.co/ivanfioravanti/d1-2B-gestures-CoreAI) | 0 | 1 |
-| [jbilcke/timestral-coreai](https://huggingface.co/jbilcke/timestral-coreai) | 0 | 1 |
-| [smdesai/GLiNER25-Multi-FP16-CoreAI](https://huggingface.co/smdesai/GLiNER25-Multi-FP16-CoreAI) | 0 | 1 |
-| [tayarndt/Mage-VL-Cowork-CoreAI](https://huggingface.co/tayarndt/Mage-VL-Cowork-CoreAI) | 0 | 1 |
+| [ilsvls/gigaam-v4-coreai](https://huggingface.co/ilsvls/gigaam-v4-coreai) | 17 | 1 |
+| [flyingfishinwater/coreaiimages](https://huggingface.co/flyingfishinwater/coreaiimages) | 0 | 1 |
