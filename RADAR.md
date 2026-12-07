@@ -25,7 +25,6 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [bubstackdev/corsairs](https://github.com/bubstackdev/corsairs) | 0 | 2026-10-15 | strong | Running models in your app | Safe Rust inference using Apple Core AI on Apple Silicon |
 | [caguilar-dev/moss-soundeffect-coreai](https://github.com/caguilar-dev/moss-soundeffect-coreai) | 0 | 2026-09-05 | strong | Models | Experimental Core AI port and native Swift runtime for MOSS SoundEffect v2 |
 | [elnaggaralex/OnDeviceAI](https://github.com/elnaggaralex/OnDeviceAI) | 0 | 2026-10-10 | strong | Running models in your app | iOS App to test iOS Apple Intelligence models and custom Core AI Models |
-| [hbmartin/Foundation-Models-and-Core-AI-and-MLX-skills](https://github.com/hbmartin/Foundation-Models-and-Core-AI-and-MLX-skills) | 0 | 2026-07-27 | strong | Learning | An independent, evidence-backed guide and research corpus for Apple's 2026 on-device AI stack: Foundation Models, Core AI, MLX, Evaluations, Speech, and Metal. |
 | [laclouis5/rfdetr-coreai](https://github.com/laclouis5/rfdetr-coreai) | 0 | 2026-06-17 | strong | Conversion | Convert RF-DETR (Roboflow) object detectors to Core AI .aimodel assets for macOS/iOS. |
 | [prayush21/apple-ai-inference](https://github.com/prayush21/apple-ai-inference) | 0 | 2026-09-21 | strong | Models | Ports of the WWDC26 Core AI toolchain: snakeAI, SmolLM2, and a zero-shot System One decision model benchmarked against Jev and Laya |
 | [rock74710/TypelessCoreAI](https://github.com/rock74710/TypelessCoreAI) | 0 | 2026-11-30 | strong | Models | macOS dictation with Apple Speech and Breeze Core AI |
@@ -34,5 +33,8 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 
 | Model | Downloads | Likes |
 |---|---|---|
-| [ilsvls/gigaam-v4-coreai](https://huggingface.co/ilsvls/gigaam-v4-coreai) | 17 | 1 |
-| [flyingfishinwater/coreaiimages](https://huggingface.co/flyingfishinwater/coreaiimages) | 0 | 1 |
+| [warshanks/gemma-4-12B-it-coreai](https://huggingface.co/warshanks/gemma-4-12B-it-coreai) | 506 | 0 |
+| [gafiatulin/vibevoice-0.5b-coreai](https://huggingface.co/gafiatulin/vibevoice-0.5b-coreai) | 24 | 0 |
+| [gafiatulin/vibevoice-1.5b-coreai](https://huggingface.co/gafiatulin/vibevoice-1.5b-coreai) | 16 | 0 |
+| [CarstenL/whisper-large-v3-turbo-coreai](https://huggingface.co/CarstenL/whisper-large-v3-turbo-coreai) | 12 | 0 |
+| [ronbakker/chatterbox-nano-int4-int8-coreai](https://huggingface.co/ronbakker/chatterbox-nano-int4-int8-coreai) | 10 | 2 |

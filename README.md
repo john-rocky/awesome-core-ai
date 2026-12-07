@@ -70,6 +70,7 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [RahulRachuri/bonsai-swift](https://github.com/RahulRachuri/bonsai-swift) — Bonsai 2 27B (PrismML ternary Qwen3.8) on Apple Core AI, in Swift.
 - [xocialize/coreai-realesrgan-swift](https://github.com/xocialize/coreai-realesrgan-swift) — Real-ESRGAN 4× super-resolution on the Apple Neural Engine via CoreAI — fp16, parity-locked, macOS 27+.
 - [katlun-lgtm/mobileportrait-mlx](https://github.com/katlun-lgtm/mobileportrait-mlx) — MobilePortrait ported to MLX for real-time face animation on Apple Silicon (M3 Max); incl. Core AI / ANE conversion experiments
+- [flynn33/Mirmir](https://github.com/flynn33/Mirmir) — Roadmap-driven native macOS video enhancement and upscaling with Apple frameworks, deterministic ASH orchestration, and optional on-device Core AI.
 
 ## Conversion
 
@@ -88,6 +89,7 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [intexcor/torch-ane](https://github.com/intexcor/torch-ane) — Run PyTorch models on the Apple Neural Engine via Core AI: compile any nn.Module, LLMs with KV cache, Stable Diffusion.
 - [kevinqz/coreai-fabric](https://github.com/kevinqz/coreai-fabric) — The conversion fabric for Apple Core AI — agent-first pipeline turning upstream models into provenance-verified .aimodel artifacts, indexed by coreai-catalog
 - [gwenn-ha-dev/Siliconed](https://github.com/gwenn-ha-dev/Siliconed) — Local image generation and editing on Apple silicon, built on Core AI.
+- [alexpospekhov/inkling-2-mini-apple-silicon](https://github.com/alexpospekhov/inkling-2-mini-apple-silicon) — Native Swift 6, Metal, and Apple Core AI runtimes for Inkling-2-Mini (26.4B MoE VLM, zero Python)
 
 ## Serving
 
