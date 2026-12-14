@@ -90,6 +90,8 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [kevinqz/coreai-fabric](https://github.com/kevinqz/coreai-fabric) — The conversion fabric for Apple Core AI — agent-first pipeline turning upstream models into provenance-verified .aimodel artifacts, indexed by coreai-catalog
 - [gwenn-ha-dev/Siliconed](https://github.com/gwenn-ha-dev/Siliconed) — Local image generation and editing on Apple silicon, built on Core AI.
 - [alexpospekhov/inkling-2-mini-apple-silicon](https://github.com/alexpospekhov/inkling-2-mini-apple-silicon) — Native Swift 6, Metal, and Apple Core AI runtimes for Inkling-2-Mini (26.4B MoE VLM, zero Python)
+- [alexpospekhov/coreml-physicsnemo](https://github.com/alexpospekhov/coreml-physicsnemo) — All 32 NVIDIA PhysicsNeMo 2.1.1 architectures in Swift 6.4 + MLX and 26 verified checkpoints in Apple Core AI (100% Metal GPU).
+- [mweinbach/cohere-whisper-coreai](https://github.com/mweinbach/cohere-whisper-coreai) — Apple Core AI conversion, LUT palettization, and native Swift + Metal runtime for Cohere Transcribe 2.0 (2B & 450M Nano)
 
 ## Serving
 
