@@ -71,6 +71,8 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [xocialize/coreai-realesrgan-swift](https://github.com/xocialize/coreai-realesrgan-swift) — Real-ESRGAN 4× super-resolution on the Apple Neural Engine via CoreAI — fp16, parity-locked, macOS 27+.
 - [katlun-lgtm/mobileportrait-mlx](https://github.com/katlun-lgtm/mobileportrait-mlx) — MobilePortrait ported to MLX for real-time face animation on Apple Silicon (M3 Max); incl. Core AI / ANE conversion experiments
 - [flynn33/Mirmir](https://github.com/flynn33/Mirmir) — Roadmap-driven native macOS video enhancement and upscaling with Apple frameworks, deterministic ASH orchestration, and optional on-device Core AI.
+- [zzzerokyute/coreai-say](https://github.com/zzzerokyute/coreai-say) — coreai speech synthesizer
+- [elloray/moss-on-iphone](https://github.com/elloray/moss-on-iphone) — My Swift port of MOSS-Transcribe-Diarize for offline transcription and speaker diarization on iPhone and Apple silicon Macs.
 
 ## Conversion
 
@@ -92,6 +94,8 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [alexpospekhov/inkling-2-mini-apple-silicon](https://github.com/alexpospekhov/inkling-2-mini-apple-silicon) — Native Swift 6, Metal, and Apple Core AI runtimes for Inkling-2-Mini (26.4B MoE VLM, zero Python)
 - [alexpospekhov/coreml-physicsnemo](https://github.com/alexpospekhov/coreml-physicsnemo) — All 32 NVIDIA PhysicsNeMo 2.1.1 architectures in Swift 6.4 + MLX and 26 verified checkpoints in Apple Core AI (100% Metal GPU).
 - [mweinbach/cohere-whisper-coreai](https://github.com/mweinbach/cohere-whisper-coreai) — Apple Core AI conversion, LUT palettization, and native Swift + Metal runtime for Cohere Transcribe 2.0 (2B & 450M Nano)
+- [luokelabs/qwen3-asr-ane](https://github.com/luokelabs/qwen3-asr-ane) — Qwen3-ASR-1.7B end to end on the Apple Neural Engine (Mac and iPhone): Core ML encoder, Core AI decoder, 4-bit GPTQ, draft verification
+- [acmeup/coreai-diffusion-converter](https://github.com/acmeup/coreai-diffusion-converter) — Convert Stable Diffusion and FLUX.2 Klein diffusers models into single-file Core AI packs (.caipack)
 
 ## Serving
 
@@ -104,6 +108,7 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [Core AI knowledge base](https://john-rocky.github.io/coreai-model-zoo/) — Engineering notes organized by topic: stateful KV cache, AOT and specialization, ANE vs GPU authoring rules, quantization levels, chunked prefill, speculative decoding, custom Metal kernels. [`llms.txt`](https://john-rocky.github.io/coreai-model-zoo/llms.txt) indexes every page. ([source](https://github.com/john-rocky/coreai-model-zoo/tree/main/knowledge))
 - [rwrun/coreAIvsMLLLM](https://github.com/rwrun/coreAIvsMLLLM) — Core AI vs MLX LLM comparison on iOS (Russian).
 - [cadamcat/llms-on-apple-neural-engine](https://github.com/cadamcat/llms-on-apple-neural-engine) — Apple Neural Engine against GPU for local LLM inference on Apple silicon: Core ML, Core AI, MLX and Metal benchmarks, with reproducible tests.
+- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) — The fasters, fully local alternative to Skydive.A local-first macOS computer-use agent powered by Gemma and Apple Core AI.
 
 ## Learning
 

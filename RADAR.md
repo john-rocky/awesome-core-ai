@@ -13,30 +13,31 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 |---|---|---|---|---|---|
 | [arraypress/swift-music-transcriber](https://github.com/arraypress/swift-music-transcriber) | 3 | 2026-09-22 | weak | Running models in your app | Multi-instrument music transcription for Swift: MuScriptor on Apple's Core AI, audio in, one MIDI track per instrument out |
 | [objevovat/fairplay-sap-core-airplay2-sender-authentication-handshake](https://github.com/objevovat/fairplay-sap-core-airplay2-sender-authentication-handshake) | 3 | 2026-08-03 | weak | Learning | Apple FairPlay SAP authentication handshake for AirPlay 2 senders, reimplemented from scratch in 6 languages — Go, C, Rust, C#, Kotlin, Python. |
+| [Actindo/actindo-cli](https://github.com/Actindo/actindo-cli) | 1 | 2026-12-13 | strong | ? | Command-line client for coreAI |
 | [arraypress/swift-image-generation](https://github.com/arraypress/swift-image-generation) | 1 | 2026-10-11 | weak | Benchmarks & engineering notes | Pictures from words — and edits of pictures — on this machine: FLUX.2 Klein 4B and SANA Sprint 1.6B on Apple Core AI |
 | [ehsanhafij-hub/core-ai-03-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-03-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [ehsanhafij-hub/core-ai-07-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-07-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [ehsanhafij-hub/core-ai-11-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-11-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [ehsanhafij-hub/core-ai-15-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-15-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [jankenshow/onnxruntime-coreai-ep](https://github.com/jankenshow/onnxruntime-coreai-ep) | 1 | 2026-11-22 | strong | Conversion | (no description) |
-| [Actindo/actindo-cli](https://github.com/Actindo/actindo-cli) | 0 | 2026-12-13 | strong | ? | Command-line client for coreAI |
 | [SoreGus/AppleCoreAI](https://github.com/SoreGus/AppleCoreAI) | 0 | 2026-09-29 | strong | Learning | (no description) |
 | [alexpospekhov/cosmos-egm-apple-silicon](https://github.com/alexpospekhov/cosmos-egm-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | Native Apple Silicon ports of NVIDIA Cosmos-Embed1-448p (Core AI ANE + GPU) and EGM-4B (MLX 4-bit) for physical vision and grounding. |
 | [alexpospekhov/earth2-apple-silicon](https://github.com/alexpospekhov/earth2-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | Native Apple Silicon ports of NVIDIA Earth-2 v1.0 models (FourCastNet 3, cBottle, StormScope) on MLX and Core AI GPU, verified in FP64. |
 | [alexpospekhov/kumo-apple-silicon](https://github.com/alexpospekhov/kumo-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | NVIDIA Kumo-Forecast 1.2 and Kumo-Anomaly multivariate time-series models running 100% on Apple Neural Engine (0% GPU), verified in FP64. |
 | [alexpospekhov/nemo-retriever-apple-silicon](https://github.com/alexpospekhov/nemo-retriever-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | 4 NVIDIA Nemotron Retriever models (Embed 1B, Rerank 1B, Pixtral 24L Vision, Page Elements v3) running 100% on Apple Neural Engine (0% GPU). |
-| [bubstackdev/corsairs](https://github.com/bubstackdev/corsairs) | 0 | 2026-10-15 | strong | Running models in your app | Safe Rust inference using Apple Core AI on Apple Silicon |
 | [caguilar-dev/moss-soundeffect-coreai](https://github.com/caguilar-dev/moss-soundeffect-coreai) | 0 | 2026-09-05 | strong | Models | Experimental Core AI port and native Swift runtime for MOSS SoundEffect v2 |
+| [ghotriw/MisakiKit](https://github.com/ghotriw/MisakiKit) | 0 | 2026-12-15 | strong | Conversion | Swift implementation of Misaki G2P (grapheme-to-phoneme) for Kokoro TTS and other speech synthesis engines. |
 | [laclouis5/rfdetr-coreai](https://github.com/laclouis5/rfdetr-coreai) | 0 | 2026-06-17 | strong | Conversion | Convert RF-DETR (Roboflow) object detectors to Core AI .aimodel assets for macOS/iOS. |
-| [prayush21/apple-ai-inference](https://github.com/prayush21/apple-ai-inference) | 0 | 2026-09-21 | strong | Models | Ports of the WWDC26 Core AI toolchain: snakeAI, SmolLM2, and a zero-shot System One decision model benchmarked against Jev and Laya |
 | [rock74710/TypelessCoreAI](https://github.com/rock74710/TypelessCoreAI) | 0 | 2026-11-30 | strong | Models | macOS dictation with Apple Speech and Breeze Core AI |
 
 ## Hugging Face
 
 | Model | Downloads | Likes |
 |---|---|---|
-| [anemll/Qwen4-35B-A3B-CoreAI-ANE](https://huggingface.co/anemll/Qwen4-35B-A3B-CoreAI-ANE) | 6752 | 2 |
-| [warshanks/gemma-4-12B-it-coreai](https://huggingface.co/warshanks/gemma-4-12B-it-coreai) | 511 | 0 |
-| [CarstenL/whisper-large-v3-turbo-coreai](https://huggingface.co/CarstenL/whisper-large-v3-turbo-coreai) | 172 | 0 |
-| [zedle/sdxl-lightning-4step-coreai](https://huggingface.co/zedle/sdxl-lightning-4step-coreai) | 13 | 1 |
-| [gafiatulin/vibevoice-0.5b-coreai](https://huggingface.co/gafiatulin/vibevoice-0.5b-coreai) | 6 | 0 |
+| [anemll/Qwen4-35B-A3B-CoreAI-ANE](https://huggingface.co/anemll/Qwen4-35B-A3B-CoreAI-ANE) | 19437 | 3 |
+| [luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE](https://huggingface.co/luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE) | 822 | 3 |
+| [CarstenL/whisper-large-v3-turbo-coreai](https://huggingface.co/CarstenL/whisper-large-v3-turbo-coreai) | 170 | 0 |
+| [warshanks/gemma-4-12B-it-coreai](https://huggingface.co/warshanks/gemma-4-12B-it-coreai) | 116 | 0 |
+| [Ray00000/Qwen3-ASR-0.6B-CoreAI-ANE](https://huggingface.co/Ray00000/Qwen3-ASR-0.6B-CoreAI-ANE) | 93 | 1 |
+| [Ray00000/Qwen3-ASR-1.7B-CoreAI-ANE](https://huggingface.co/Ray00000/Qwen3-ASR-1.7B-CoreAI-ANE) | 61 | 1 |
+| [Ray00000/MOSS-Transcribe-Diarize-0.9B-CoreAI-ANE](https://huggingface.co/Ray00000/MOSS-Transcribe-Diarize-0.9B-CoreAI-ANE) | 21 | 1 |
