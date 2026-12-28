@@ -73,6 +73,7 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [flynn33/Mirmir](https://github.com/flynn33/Mirmir) — Roadmap-driven native macOS video enhancement and upscaling with Apple frameworks, deterministic ASH orchestration, and optional on-device Core AI.
 - [zzzerokyute/coreai-say](https://github.com/zzzerokyute/coreai-say) — coreai speech synthesizer
 - [elloray/moss-on-iphone](https://github.com/elloray/moss-on-iphone) — My Swift port of MOSS-Transcribe-Diarize for offline transcription and speaker diarization on iPhone and Apple silicon Macs.
+- [m0vs7n3/photophantom](https://github.com/m0vs7n3/photophantom) — CUDA-free LingBot-Map 2.0 streaming 3D reconstruction on Apple Silicon (PyTorch MPS) with textured mesh fusion and a plan for on-device iPhone inference via.
 
 ## Conversion
 
@@ -96,6 +97,8 @@ I maintain this list. The links in this table are my own projects, and the secti
 - [mweinbach/cohere-whisper-coreai](https://github.com/mweinbach/cohere-whisper-coreai) — Apple Core AI conversion, LUT palettization, and native Swift + Metal runtime for Cohere Transcribe 2.0 (2B & 450M Nano)
 - [luokelabs/qwen3-asr-ane](https://github.com/luokelabs/qwen3-asr-ane) — Qwen3-ASR-1.7B end to end on the Apple Neural Engine (Mac and iPhone): Core ML encoder, Core AI decoder, 4-bit GPTQ, draft verification
 - [acmeup/coreai-diffusion-converter](https://github.com/acmeup/coreai-diffusion-converter) — Convert Stable Diffusion and FLUX.2 Klein diffusers models into single-file Core AI packs (.caipack)
+- [luokelabs/qwen3.5-0.8b-ane](https://github.com/luokelabs/qwen3.5-0.8b-ane) — Qwen3.5-0.8B on the Apple Neural Engine (Mac and iPhone): 4-bit GPTQ, Core AI export with token-tree entries, draft verification
+- [PycKamil/awesome-apple-neural-engine](https://github.com/PycKamil/awesome-apple-neural-engine) — Models, apps and tools that run on the Apple Neural Engine through LiteRT-LM and Core AI
 
 ## Serving
 

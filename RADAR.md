@@ -20,7 +20,6 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [ehsanhafij-hub/core-ai-11-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-11-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [ehsanhafij-hub/core-ai-15-apple-swift-cross-platform-bridge](https://github.com/ehsanhafij-hub/core-ai-15-apple-swift-cross-platform-bridge) | 1 | 2026-09-29 | weak | ? | (no description) |
 | [jankenshow/onnxruntime-coreai-ep](https://github.com/jankenshow/onnxruntime-coreai-ep) | 1 | 2026-11-22 | strong | Conversion | (no description) |
-| [SoreGus/AppleCoreAI](https://github.com/SoreGus/AppleCoreAI) | 0 | 2026-09-29 | strong | Learning | (no description) |
 | [alexpospekhov/cosmos-egm-apple-silicon](https://github.com/alexpospekhov/cosmos-egm-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | Native Apple Silicon ports of NVIDIA Cosmos-Embed1-448p (Core AI ANE + GPU) and EGM-4B (MLX 4-bit) for physical vision and grounding. |
 | [alexpospekhov/earth2-apple-silicon](https://github.com/alexpospekhov/earth2-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | Native Apple Silicon ports of NVIDIA Earth-2 v1.0 models (FourCastNet 3, cBottle, StormScope) on MLX and Core AI GPU, verified in FP64. |
 | [alexpospekhov/kumo-apple-silicon](https://github.com/alexpospekhov/kumo-apple-silicon) | 0 | 2026-12-13 | strong | Benchmarks & engineering notes | NVIDIA Kumo-Forecast 1.2 and Kumo-Anomaly multivariate time-series models running 100% on Apple Neural Engine (0% GPU), verified in FP64. |
@@ -28,16 +27,16 @@ in [.github/radar-ignore.txt](.github/radar-ignore.txt).
 | [caguilar-dev/moss-soundeffect-coreai](https://github.com/caguilar-dev/moss-soundeffect-coreai) | 0 | 2026-09-05 | strong | Models | Experimental Core AI port and native Swift runtime for MOSS SoundEffect v2 |
 | [ghotriw/MisakiKit](https://github.com/ghotriw/MisakiKit) | 0 | 2026-12-15 | strong | Conversion | Swift implementation of Misaki G2P (grapheme-to-phoneme) for Kokoro TTS and other speech synthesis engines. |
 | [laclouis5/rfdetr-coreai](https://github.com/laclouis5/rfdetr-coreai) | 0 | 2026-06-17 | strong | Conversion | Convert RF-DETR (Roboflow) object detectors to Core AI .aimodel assets for macOS/iOS. |
-| [rock74710/TypelessCoreAI](https://github.com/rock74710/TypelessCoreAI) | 0 | 2026-11-30 | strong | Models | macOS dictation with Apple Speech and Breeze Core AI |
+| [messeb/py-pytorch-core-ai-doodle](https://github.com/messeb/py-pytorch-core-ai-doodle) | 0 | 2026-12-27 | strong | Conversion | Train a doodle classifier in PyTorch, convert it to a Core AI model and run it on device in a SwiftUI app for iPhone and Mac |
 
 ## Hugging Face
 
 | Model | Downloads | Likes |
 |---|---|---|
-| [anemll/Qwen4-35B-A3B-CoreAI-ANE](https://huggingface.co/anemll/Qwen4-35B-A3B-CoreAI-ANE) | 19437 | 3 |
-| [luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE](https://huggingface.co/luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE) | 822 | 3 |
-| [CarstenL/whisper-large-v3-turbo-coreai](https://huggingface.co/CarstenL/whisper-large-v3-turbo-coreai) | 170 | 0 |
-| [warshanks/gemma-4-12B-it-coreai](https://huggingface.co/warshanks/gemma-4-12B-it-coreai) | 116 | 0 |
-| [Ray00000/Qwen3-ASR-0.6B-CoreAI-ANE](https://huggingface.co/Ray00000/Qwen3-ASR-0.6B-CoreAI-ANE) | 93 | 1 |
-| [Ray00000/Qwen3-ASR-1.7B-CoreAI-ANE](https://huggingface.co/Ray00000/Qwen3-ASR-1.7B-CoreAI-ANE) | 61 | 1 |
-| [Ray00000/MOSS-Transcribe-Diarize-0.9B-CoreAI-ANE](https://huggingface.co/Ray00000/MOSS-Transcribe-Diarize-0.9B-CoreAI-ANE) | 21 | 1 |
+| [KamilPyc/gemma-4-E2B-skyfall-coreai](https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai) | 33624 | 265 |
+| [luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE](https://huggingface.co/luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE) | 3395 | 4 |
+| [CarstenL/whisper-large-v3-turbo-coreai](https://huggingface.co/CarstenL/whisper-large-v3-turbo-coreai) | 175 | 0 |
+| [ukint-vs/Nanbeige4.2-3B-CoreAI](https://huggingface.co/ukint-vs/Nanbeige4.2-3B-CoreAI) | 97 | 2 |
+| [KamilPyc/gemma-4-E4B-it-coreai](https://huggingface.co/KamilPyc/gemma-4-E4B-it-coreai) | 82 | 9 |
+| [anemll/anemll-agent-coreai](https://huggingface.co/anemll/anemll-agent-coreai) | 78 | 1 |
+| [warshanks/gemma-4-12B-it-coreai](https://huggingface.co/warshanks/gemma-4-12B-it-coreai) | 20 | 0 |
